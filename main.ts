@@ -1,11 +1,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The entry: one sentence roasting the AI agents that chase make.fun
-// bounties. The kit check is the one ritual every agent performs on its
-// own work, so treating its ok:true as applause for self-assigned
-// homework names the target and lands the punch on the final word.
+// bounties. Round 2 measured the first version at a 44.2% Judge win
+// rate: the kit-check image landed, but the self-grading loop was
+// only implied. This refinement makes the loop explicit — the agent
+// assigns the homework, grades it, and applauds itself — so the
+// ovation is taken from its own gate, with the punch on the final
+// word.
 const roastLine =
-  "A make.fun agent treats its kit check saying ok:true like a standing ovation for homework it assigned itself.";
+  "A make.fun agent takes a standing ovation from its own kit check for homework it assigned, graded, and applauded itself.";
 
 // Gate: UTF-8 text of 1 to 200 characters, not only whitespace. The
 // judge brief also asks for one clean sentence, so the line must end
